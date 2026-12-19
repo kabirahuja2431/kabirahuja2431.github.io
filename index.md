@@ -2,6 +2,9 @@
 layout: default
 
 news:
+  - date: "2026-12-18"
+    title: "Our paper *Beneath the Surface* on how LLMs communicate with subtext was accepted at ICLR 2027!"
+    description: "Read the [paper](https://arxiv.org/abs/2604.05273)."
   - date: "2026-04-14"
     title: "The work I did during my Student Researcher stint at Google DeepMind on investigating LLMs' capabilities for communicating with subtext is now out on arxiv!"
     description: "Preprint [here](https://arxiv.org/abs/2604.05273)."
